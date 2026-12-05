@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+tensorflow
+python-binance
+matplotlib
+seaborn
+python-dotenv # for .env handling
+requests # to fetch NHL data
+pytz # for CET timezone handling
