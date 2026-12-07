@@ -1,0 +1,5 @@
+date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
+2026-12-13,2026-12-07T15:59:42+01:00,2026020527,2026-12-13T18:00:00Z,Boston Bruins,BOS,Carolina Hurricanes,CAR,Boston Bruins versus Carolina Hurricanes,Carolina Hurricanes,CAR,HOME,0.9
+2026-12-13,2026-12-07T15:59:42+01:00,2026020528,2026-12-13T23:00:00Z,Columbus Blue Jackets,CBJ,New York Rangers,NYR,Columbus Blue Jackets versus New York Rangers,New York Rangers,NYR,HOME,0.7964
+2026-12-13,2026-12-07T15:59:42+01:00,2026020529,2026-12-14T00:00:00Z,Anaheim Ducks,ANA,Toronto Maple Leafs,TOR,Anaheim Ducks versus Toronto Maple Leafs,Anaheim Ducks,ANA,AWAY,0.5614
+2026-12-13,2026-12-07T15:59:42+01:00,2026020530,2026-12-14T01:00:00Z,Tampa Bay Lightning,TBL,St. Louis Blues,STL,Tampa Bay Lightning versus St. Louis Blues,St. Louis Blues,STL,HOME,0.6049
