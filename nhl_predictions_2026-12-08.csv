@@ -1,11 +1,11 @@
 date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
-2026-12-08,2026-12-07T15:59:42+01:00,2026020486,2026-12-09T00:00:00Z,Vegas Golden Knights,VGK,Montréal Canadiens,MTL,Vegas Golden Knights versus Montréal Canadiens,Vegas Golden Knights,VGK,AWAY,0.8614
-2026-12-08,2026-12-07T15:59:42+01:00,2026020487,2026-12-09T00:00:00Z,Anaheim Ducks,ANA,Ottawa Senators,OTT,Anaheim Ducks versus Ottawa Senators,Ottawa Senators,OTT,HOME,0.9
-2026-12-08,2026-12-07T15:59:42+01:00,2026020488,2026-12-09T00:00:00Z,Boston Bruins,BOS,Florida Panthers,FLA,Boston Bruins versus Florida Panthers,Florida Panthers,FLA,HOME,0.6367
-2026-12-08,2026-12-07T15:59:42+01:00,2026020490,2026-12-09T00:00:00Z,New York Rangers,NYR,Carolina Hurricanes,CAR,New York Rangers versus Carolina Hurricanes,Carolina Hurricanes,CAR,HOME,0.9
-2026-12-08,2026-12-07T15:59:42+01:00,2026020492,2026-12-09T00:00:00Z,Philadelphia Flyers,PHI,Winnipeg Jets,WPG,Philadelphia Flyers versus Winnipeg Jets,Winnipeg Jets,WPG,HOME,0.8332
-2026-12-08,2026-12-07T15:59:42+01:00,2026020489,2026-12-09T00:30:00Z,Chicago Blackhawks,CHI,Pittsburgh Penguins,PIT,Chicago Blackhawks versus Pittsburgh Penguins,Pittsburgh Penguins,PIT,HOME,0.5153
-2026-12-08,2026-12-07T15:59:42+01:00,2026020491,2026-12-09T01:00:00Z,Colorado Avalanche,COL,St. Louis Blues,STL,Colorado Avalanche versus St. Louis Blues,Colorado Avalanche,COL,AWAY,0.8221
-2026-12-08,2026-12-07T15:59:42+01:00,2026020493,2026-12-09T01:00:00Z,Nashville Predators,NSH,Calgary Flames,CGY,Nashville Predators versus Calgary Flames,Nashville Predators,NSH,AWAY,0.8892
-2026-12-08,2026-12-07T15:59:42+01:00,2026020494,2026-12-09T01:00:00Z,Edmonton Oilers,EDM,Minnesota Wild,MIN,Edmonton Oilers versus Minnesota Wild,Minnesota Wild,MIN,HOME,0.7269
-2026-12-08,2026-12-07T15:59:42+01:00,2026020495,2026-12-09T03:00:00Z,Seattle Kraken,SEA,San Jose Sharks,SJS,Seattle Kraken versus San Jose Sharks,Seattle Kraken,SEA,AWAY,0.8208
+2026-12-08,2026-12-08T14:50:06+01:00,2026020486,2026-12-09T00:00:00Z,Vegas Golden Knights,VGK,Montréal Canadiens,MTL,Vegas Golden Knights versus Montréal Canadiens,Vegas Golden Knights,VGK,AWAY,0.8614
+2026-12-08,2026-12-08T14:50:06+01:00,2026020487,2026-12-09T00:00:00Z,Anaheim Ducks,ANA,Ottawa Senators,OTT,Anaheim Ducks versus Ottawa Senators,Ottawa Senators,OTT,HOME,0.9
+2026-12-08,2026-12-08T14:50:06+01:00,2026020488,2026-12-09T00:00:00Z,Boston Bruins,BOS,Florida Panthers,FLA,Boston Bruins versus Florida Panthers,Florida Panthers,FLA,HOME,0.6367
+2026-12-08,2026-12-08T14:50:06+01:00,2026020490,2026-12-09T00:00:00Z,New York Rangers,NYR,Carolina Hurricanes,CAR,New York Rangers versus Carolina Hurricanes,Carolina Hurricanes,CAR,HOME,0.9
+2026-12-08,2026-12-08T14:50:06+01:00,2026020492,2026-12-09T00:00:00Z,Philadelphia Flyers,PHI,Winnipeg Jets,WPG,Philadelphia Flyers versus Winnipeg Jets,Winnipeg Jets,WPG,HOME,0.8332
+2026-12-08,2026-12-08T14:50:06+01:00,2026020489,2026-12-09T00:30:00Z,Chicago Blackhawks,CHI,Pittsburgh Penguins,PIT,Chicago Blackhawks versus Pittsburgh Penguins,Pittsburgh Penguins,PIT,HOME,0.5153
+2026-12-08,2026-12-08T14:50:06+01:00,2026020491,2026-12-09T01:00:00Z,Colorado Avalanche,COL,St. Louis Blues,STL,Colorado Avalanche versus St. Louis Blues,Colorado Avalanche,COL,AWAY,0.8433
+2026-12-08,2026-12-08T14:50:06+01:00,2026020493,2026-12-09T01:00:00Z,Nashville Predators,NSH,Calgary Flames,CGY,Nashville Predators versus Calgary Flames,Nashville Predators,NSH,AWAY,0.8892
+2026-12-08,2026-12-08T14:50:06+01:00,2026020494,2026-12-09T01:00:00Z,Edmonton Oilers,EDM,Minnesota Wild,MIN,Edmonton Oilers versus Minnesota Wild,Minnesota Wild,MIN,HOME,0.7269
+2026-12-08,2026-12-08T14:50:06+01:00,2026020495,2026-12-09T03:00:00Z,Seattle Kraken,SEA,San Jose Sharks,SJS,Seattle Kraken versus San Jose Sharks,Seattle Kraken,SEA,AWAY,0.8208
