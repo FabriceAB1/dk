@@ -1,6 +1,0 @@
-date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
-2026-12-14,2026-12-10T14:12:46+01:00,2026020531,2026-12-14T19:00:00Z,Buffalo Sabres,BUF,Ottawa Senators,OTT,Buffalo Sabres versus Ottawa Senators,Ottawa Senators,OTT,HOME,0.8982
-2026-12-14,2026-12-10T14:12:46+01:00,2026020532,2026-12-15T00:00:00Z,Florida Panthers,FLA,Philadelphia Flyers,PHI,Florida Panthers versus Philadelphia Flyers,Florida Panthers,FLA,AWAY,0.9
-2026-12-14,2026-12-10T14:12:46+01:00,2026020533,2026-12-15T00:30:00Z,Edmonton Oilers,EDM,Montréal Canadiens,MTL,Edmonton Oilers versus Montréal Canadiens,Edmonton Oilers,EDM,AWAY,0.9
-2026-12-14,2026-12-10T14:12:46+01:00,2026020534,2026-12-15T02:00:00Z,Utah Mammoth,UTA,Colorado Avalanche,COL,Utah Mammoth versus Colorado Avalanche,Colorado Avalanche,COL,HOME,0.9
-2026-12-14,2026-12-10T14:12:46+01:00,2026020535,2026-12-15T03:00:00Z,Vancouver Canucks,VAN,San Jose Sharks,SJS,Vancouver Canucks versus San Jose Sharks,San Jose Sharks,SJS,HOME,0.9

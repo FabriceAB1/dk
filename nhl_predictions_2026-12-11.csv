@@ -1,5 +1,0 @@
-date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
-2026-12-11,2026-12-10T14:12:45+01:00,2026020510,2026-12-12T00:00:00Z,New York Rangers,NYR,Detroit Red Wings,DET,New York Rangers versus Detroit Red Wings,New York Rangers,NYR,AWAY,0.737
-2026-12-11,2026-12-10T14:12:45+01:00,2026020511,2026-12-12T00:00:00Z,Calgary Flames,CGY,Philadelphia Flyers,PHI,Calgary Flames versus Philadelphia Flyers,Philadelphia Flyers,PHI,HOME,0.5297
-2026-12-11,2026-12-10T14:12:45+01:00,2026020512,2026-12-12T00:00:00Z,New York Islanders,NYI,Carolina Hurricanes,CAR,New York Islanders versus Carolina Hurricanes,Carolina Hurricanes,CAR,HOME,0.9
-2026-12-11,2026-12-10T14:12:45+01:00,2026020513,2026-12-12T03:00:00Z,Los Angeles Kings,LAK,San Jose Sharks,SJS,Los Angeles Kings versus San Jose Sharks,Los Angeles Kings,LAK,AWAY,0.884

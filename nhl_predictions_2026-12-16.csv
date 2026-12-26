@@ -1,5 +1,0 @@
-date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
-2026-12-16,2026-12-10T14:12:47+01:00,2026020547,2026-12-17T00:30:00Z,New York Rangers,NYR,Philadelphia Flyers,PHI,New York Rangers versus Philadelphia Flyers,New York Rangers,NYR,AWAY,0.6795
-2026-12-16,2026-12-10T14:12:47+01:00,2026020548,2026-12-17T02:00:00Z,New York Islanders,NYI,Colorado Avalanche,COL,New York Islanders versus Colorado Avalanche,Colorado Avalanche,COL,HOME,0.9
-2026-12-16,2026-12-10T14:12:47+01:00,2026020549,2026-12-17T02:00:00Z,Vancouver Canucks,VAN,Anaheim Ducks,ANA,Vancouver Canucks versus Anaheim Ducks,Anaheim Ducks,ANA,HOME,0.9
-2026-12-16,2026-12-10T14:12:47+01:00,2026020550,2026-12-17T03:00:00Z,San Jose Sharks,SJS,Vegas Golden Knights,VGK,San Jose Sharks versus Vegas Golden Knights,Vegas Golden Knights,VGK,HOME,0.9
