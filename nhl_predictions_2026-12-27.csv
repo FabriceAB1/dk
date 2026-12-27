@@ -1,0 +1,8 @@
+date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
+2026-12-27,2026-12-27T10:06:12+01:00,2026020612,2026-12-27T20:00:00Z,Philadelphia Flyers,PHI,Chicago Blackhawks,CHI,Philadelphia Flyers versus Chicago Blackhawks,Philadelphia Flyers,PHI,AWAY,0.7945
+2026-12-27,2026-12-27T10:06:12+01:00,2026020614,2026-12-27T22:00:00Z,New York Rangers,NYR,St. Louis Blues,STL,New York Rangers versus St. Louis Blues,St. Louis Blues,STL,HOME,0.7785
+2026-12-27,2026-12-27T10:06:12+01:00,2026020613,2026-12-27T23:00:00Z,Edmonton Oilers,EDM,Columbus Blue Jackets,CBJ,Edmonton Oilers versus Columbus Blue Jackets,Edmonton Oilers,EDM,AWAY,0.9
+2026-12-27,2026-12-27T10:06:12+01:00,2026020615,2026-12-28T00:00:00Z,Dallas Stars,DAL,Montréal Canadiens,MTL,Dallas Stars versus Montréal Canadiens,Dallas Stars,DAL,AWAY,0.6218
+2026-12-27,2026-12-27T10:06:12+01:00,2026020616,2026-12-28T00:00:00Z,Boston Bruins,BOS,New Jersey Devils,NJD,Boston Bruins versus New Jersey Devils,New Jersey Devils,NJD,HOME,0.9
+2026-12-27,2026-12-27T10:06:12+01:00,2026020617,2026-12-28T00:00:00Z,Ottawa Senators,OTT,New York Islanders,NYI,Ottawa Senators versus New York Islanders,Ottawa Senators,OTT,AWAY,0.7963
+2026-12-27,2026-12-27T10:06:12+01:00,2026020618,2026-12-28T01:00:00Z,Colorado Avalanche,COL,Anaheim Ducks,ANA,Colorado Avalanche versus Anaheim Ducks,Colorado Avalanche,COL,AWAY,0.8322
