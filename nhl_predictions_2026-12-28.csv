@@ -1,0 +1,8 @@
+date,predictionTimestamp,gameId,startTimeUTC,awayTeam,awayAbbreviation,homeTeam,homeAbbreviation,matchup,predictedWinner,predictedWinnerAbbreviation,predictionSide,confidence
+2026-12-28,2026-12-28T08:51:46+01:00,2026020619,2026-12-28T19:00:00Z,Vegas Golden Knights,VGK,Minnesota Wild,MIN,Vegas Golden Knights versus Minnesota Wild,Minnesota Wild,MIN,HOME,0.6758
+2026-12-28,2026-12-28T08:51:46+01:00,2026020620,2026-12-29T00:00:00Z,Detroit Red Wings,DET,Buffalo Sabres,BUF,Detroit Red Wings versus Buffalo Sabres,Buffalo Sabres,BUF,HOME,0.9
+2026-12-28,2026-12-28T08:51:46+01:00,2026020621,2026-12-29T00:00:00Z,Nashville Predators,NSH,Florida Panthers,FLA,Nashville Predators versus Florida Panthers,Florida Panthers,FLA,HOME,0.6926
+2026-12-28,2026-12-28T08:51:46+01:00,2026020622,2026-12-29T00:00:00Z,Edmonton Oilers,EDM,Washington Capitals,WSH,Edmonton Oilers versus Washington Capitals,Edmonton Oilers,EDM,AWAY,0.8548
+2026-12-28,2026-12-28T08:51:46+01:00,2026020623,2026-12-29T00:00:00Z,Tampa Bay Lightning,TBL,Carolina Hurricanes,CAR,Tampa Bay Lightning versus Carolina Hurricanes,Carolina Hurricanes,CAR,HOME,0.9
+2026-12-28,2026-12-28T08:51:46+01:00,2026020624,2026-12-29T00:00:00Z,San Jose Sharks,SJS,Winnipeg Jets,WPG,San Jose Sharks versus Winnipeg Jets,Winnipeg Jets,WPG,HOME,0.5942
+2026-12-28,2026-12-28T08:51:46+01:00,2026020625,2026-12-29T02:30:00Z,Los Angeles Kings,LAK,Vancouver Canucks,VAN,Los Angeles Kings versus Vancouver Canucks,Los Angeles Kings,LAK,AWAY,0.9
